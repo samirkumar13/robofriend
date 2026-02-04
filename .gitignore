@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.idea/
+
+# Models & Large Files
+*.pt
+*.ppn
+*.onnx
+vosk-model-*/
+model/
+
+# Local Data & Enrollment
+enrollment_photos/
+encodings.pickle
+encodings_backup.pickle
+chat_history.jsonl
+runs/
+training_data/
+
+# Logs
+*.log
